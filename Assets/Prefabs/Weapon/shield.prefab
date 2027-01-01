@@ -40,7 +40,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5246149333221497540}
-  m_Mesh: {fileID: 4601282241198445794, guid: de34a2404d028b24fb77227a0c4013ea, type: 3}
+  m_Mesh: {fileID: -1117082489390005245, guid: d8e902738b2ab7e4d97630bc45945651, type: 3}
 --- !u!23 &660116902062334309
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -61,10 +61,12 @@ MeshRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -6538903991835684241, guid: de34a2404d028b24fb77227a0c4013ea, type: 3}
+  - {fileID: 2100000, guid: b0b66229a151d3e409b444eec1a526fa, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -82,7 +84,9 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
